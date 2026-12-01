@@ -114,6 +114,7 @@ derivation is provable in ZF (without AC):
 $$
 \frac{\forall A \in \mathcal{A} \exists ! x. x \in A_i}{\exists ! f : \mathcal{A} \to \bigcup \mathcal{A}. \forall A_i \in \mathcal{A}. f(A_i) \in A_i }
 $$
+
 Assuming for each set $$A_i$$ there exists a unique $$ x \in A_i$$ helps since
 the predicate $$P(x,y) = y \in x$$ is _functional_ as required by the axiom
 schema of replacement which states that for every functional predicate
@@ -126,10 +127,12 @@ provable inside the logic of any elementary topos.
 However, the same statement is not provable without assuming uniqueness which is
 admittedly rather restrictive for our aim. 
 
-Hence the statement 
+Hence the statement
+
 $$
 \frac{\forall A \in \mathcal{A} \exists x. x \in A_i}{\exists ! f : \mathcal{A} \to \bigcup \mathcal{A}. \forall A_i \in \mathcal{A}. f(A_i) \in A_i }
 $$
+
 has to be accepted as an axiom.  
 
 
