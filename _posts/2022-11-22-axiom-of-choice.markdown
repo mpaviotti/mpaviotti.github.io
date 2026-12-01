@@ -7,117 +7,147 @@ tags:
   - foundations 
 ---
 
-The Axiom of Choice (AC) is an axiom that states that the product of a family of non-empty sets is itself non-empty. This is a rather controversial axiom amongst mathematicians but in type theory this axiom is provable within the logic. 
+The Axiom of Choice (AC) is an axiom that states that the product of a family of
+non-empty sets is itself non-empty. This is a rather controversial axiom amongst
+mathematicians but in type theory this axiom is provable within the logic. 
 
-First off, I do not consider myself an expert on set theory, but after having this kind  of conversation with mathematicians and computer scientists I found *there are* some
-misconceptions around this axiom and the reasons why it is needed. 
+There are some misconceptions around this axiom and the reasons why it is
+needed. 
 
-For example, as you will see, it is indeed true that the axiom of choice is connected with the existential quantifier, it is not true, however, that we cannot pick an element out of the existential because the logic is classical.  
+For example, as you will see, it is indeed true that the axiom of choice is
+connected with the existential quantifier, it is not true however, that we
+cannot pick an element out of the existential because the logic is classical.
 
-In my mind there are two problems: the first is that  
+The first problem is that
 
-> the existential quantifier does not ensure there exists **one** element with a particular property in the domain of discourse
+> we would need to create a infinite proof using existential elimination for each element of the indexing set
 
 and the second is that 
 
-> we would need to create a infinite proof that uses Existential Instantiation for each element of the indexing set   
+> the existential quantifier does not ensure there exists **one** element with a particular property in the domain of discourse
 
-However, in order to fully understand what is going on we need to be more precise. 
-So first let's begin with what is the axiom of choice. 
+These two problems together make the definition of a _choice function_
+impossible without (AC). 
 
-### The axiom of choice (AC)
-The original formulation of the AC is the following. 
+### Finite Choice
+The main point I want to make here is that the problem of choice is not strictly
+connected with intuitionistic logic but more with infinity of sets.  A lot of
+times you would hear that the fact that an element exists is not the same a
+specifying which element it is. But one has to be careful here because
+existential elimination does give us an element **regardless** of whether the
+logic is classical or not. In fact, first-order logic allows us to select an
+element from a single non-empty set without the axiom of choice. 
 
-> Given a set $$X$$ and a family of non-empty sets $$\{A_x\}_{x \in X}$$ over
-> $$X$$, the infinite product of these sets, namely  $$\Pi_{x \in X}. A_{x}$$ is
-> non-empty
+To support this claim we consider the problem of choice for finite sequences of
+sets. 
 
-For the record, the infinite product is defined as follows
+Suppose we have $$A \neq \emptyset$$, then by definition $$\exists x. x \in A$$.
+Using existential elimination, we can introduce a fresh variable $$a$$ and say
+that $$a \in A$$. 
 
-$$\Pi_{x \in X}. A_{x} = \{ f : X \to \bigcup_{x \in X} A_{x} \mid f(x) = A_{x} \}$$ 
+Now assume we have two sets $$A$$ and $$B$$ non-empty. By definition this means
+$$\exists x . x \in A \wedge \exists y. y \in B$$.  Using the rules of
+first-order logic we can derive $$\exists x, y. (x \in A \wedge y \in B)$$. By
+logical deduction we know there is  an element $$a \in A$$ and an element $$b
+\in B$$, so we can construct the set 
 
-However, this statement is a little bit more packed than we would like it to be. An equivalent statement is skolemization. 
+$$ f = \{(A, a) (B, b)\}$$ 
 
-### Skolemization (Sk)
-Skolemization is what allows one to turn an existentially quantified formula into a function. Formally, skolemization is the following statement  
+which is obviously a function. 
 
-> Given a relation $$R \subseteq X \times Y$$, $$\forall x \in X. \exists y \in Y. R(x,y)$$ then $$\exists f \in X \to Y. \forall x \in X. R (x, f(x))$$ 
+Now assume we have a finite sequence of non-empty sets $$\mathcal{A}= (A_i)_{i
+\in \{1,\dots, n\}}$$.  By repeatedly applying existential elimination we can
+obtain a finite set of elements in $$\bigcup \mathcal{A}$$. 
 
-The AC is equivalent to Skolemization. A full discussion of this fact can be
-found in
-[here](https://mathoverflow.net/questions/191010/when-does-skolemization-require-the-axiom-of-choice) 
+- Choose $$x_1 \in A_1$$
+- Choose $$x_2 \in A_2$$
+- Choose $$x_3 \in A_3$$
+- ... 
+- Choose $$x_n \in A_n$$
 
-For proving that Sk $$\Rightarrow$$ AC, for a family of sets $$\{A_{x}\}_{x \in
-X}$$, we define a relation $$R(x,y) = y \in A_{x}$$.  For the other direction we
-assume a relation $$R \subseteq X \times Y$$ and then we construct the family of
-sets $$\{A_{x}\}_{x \in X}$$ such that each $$A_{x} = \{ y \mid y \in Y \text{
-and } R(x,y)\}$$. 
+This corresponds to a finite sequence of applications of existential
+elimination. This could in fact be rather large and yet, in a finite amount of
+steps we can construct the set 
 
-### The existential 
-Set theory is a first-order logic together with a set of axioms (9 of them
-exactly including the AC) postulating the existence of certain sets. Besides the
-propositional fragment of first-order logic there is also the predicate fragment
-formed by *universal quantification* ($$\forall$$) and *existential
-quantification* ($$\exists$$). 
+$$
+f = \{(1, x_1), (2, x_2), (3, x_3), \dots, (n, x_n)\}
+$$
+To prove $$f$$ is a function we now have to prove that for all $$A_i \in
+\mathcal{A}$$ there exists a unique $$x \in A_i$$ such that $$(i, x) \in f$$
+which is easy to do given how we constructed it. 
 
-The Existential Instantiation rule states that if we know there exists an $$x$$
-that satisfies the property $$P$$ and we can construct a proof from a fresh
-$$t$$ that satisfies that property to a proposition $$R$$ then we can obtain
-$$R$$
+As you can see producing a choice function is not a problem when the family of
+sets is finite. 
 
-$$\frac{\exists x. P \qquad t, P[t/x]\cdots R }{R}$$
+### Infinite Choice
+So far we never needed to define a predicate that uniquely selects an element
+from a set $A$.  Instead, we used existential elimination to obtain arbitrary
+witnesses and then pairing them into a function. 
 
-with $$t$$ free for $$x$$ in $$P$$.
+We consider a (countable) infinite family $$\mathcal{A} = (A_i)_{i \in
+\mathbb{N}}$$ to repeat the same reasoning.
 
-So here we have to treat $$t$$ carefully in that it is a fresh $$t$$ that
-satisfies $$P$$, but "we do not know what it is!". 
+In this case, _it is simply not possible in logic to perform infinitely many existential
+eliminations followed by infinitely many applications of pairing in a finite
+proof_. 
 
-The reason why I put this sentence in quotes is because this is the explanation
-that many people would use. However, to me the real reason is that *we do not
-know how many other elements in the universe exist with such a property*. There
-is certainly one, but there may be more. 
+A first naive attempt is to use the axiom of comprehension:
 
-### The problem with producing a choice function
+$$f = \{(A_i, x) \mid A_i \in \mathcal{A} \wedge x \in A_i\}$$
 
-To prove Sk we have to assume $$\forall x \in X. \exists y \in Y. R(x, y)$$ and then
-prove $$\exists f : X \to Y. \forall x \in X. R (x , f (x))$$. Though $$f : X \to Y$$ really means a relation $$f \subseteq X \times Y$$ such that it is a function, *i.e.* that for all $$x \in X$$ there exists only one $$y \in Y$$ such that $$(x,y) \in f$$. 
+However, it is not clear why  $$f$$ should be a function at all since there may be more than
+one $$x$$ for each $$A_i$$. In particular, that for each $$x \in A_i$$ we have a
+**unique** $$x \in A_i$$.  
 
-Now first we try to construct this relation $$f$$. A first naive attempt is to use the axiom of comprehension as follows
-
-$$f = \{(x, y) \mid x \in X \wedge y \in Y \wedge R(x, y)\}$$
-
-The problem is that $$f$$ is clearly not a function since there may be more than one $$y$$ per one $$x$$ in $$R$$. Notice that the above statement is very simlar to the one where we include the existential
-
-$$f = \{(x, y) \mid x \in X \wedge \exists y'. y = y' \wedge R(x, y)\}$$
-
-But this does not change much from before since we know there exists at least one $$y$$ per every $$x$$ but we do not know how many. Clearly, we can prove that for all $$x \in X$$ we have $$R(x, f(x))$$, however, we cannot prove that $$f$$ is a function. In particular, that for each $$x \in X$$ we have a **unique** $$y \in Y$$ we map $$x$$ to. 
-
-Now the question is, couldn't we just have picked one $$y$$ for each $$x$$?
-
-We could do this if we were able to use Existential Instantiation for each $$x \in
-X$$. If $$X$$ was finite then we could certainly do that as we can pick an $$n \in \mathbb{N}$$ and assume $$X$$ assuming that $$X = \{x_0, x_1, \dots, x_n \}$$.  
-Now we can construct a set of pairs $$(x_i, y_i)_{i\in \{1,\dots,n\}}$$ such that every $$(x_i, y_i) \in R$$ by repeatedly using existential instantiation. Once the set is created we can assign $$f$$ to it 
-
-$$f = \{(x_0,y_0), (x_1,y_1), \dots, (x_n, y_n)\}$$
-
-However, when $$X$$ is not finite, we cannot simply *write down* the set by hand. Instead we have to create a formula and then use set comprehension. However, there is no (open) formula of the form
+The issue is essentially that when $$X$$ is not finite, we cannot simply *write down* the set by
+hand. Instead we have to create a formula and then use set comprehension.
+However, there is no formula of the form
 
 $(x_0,y_0) \in R \wedge (x_1,y_1) \in R \wedge \dots \wedge (x_n, y_n) \in R \wedge \dots \}$$
 
-This is because formulas and proofs in set theory are finite and the one above is an infinite formula which would need an (potentially) infinite number of applications of the Existential Instantiation rule.
+since formulas and proofs are finite objects. 
+
+### Uniqueness
+Uniqueness helps in the case of infinite sequences. For example, the following
+derivation is provable in ZF (without AC): 
+
+$$
+\frac{\forall A \in \mathcal{A} \exists ! x. x \in A_i}{\exists ! f : \mathcal{A} \to \bigcup \mathcal{A}. \forall A_i \in \mathcal{A}. f(A_i) \in A_i }
+$$
+Assuming for each set $$A_i$$ there exists a unique $$ x \in A_i$$ helps since
+the predicate $$P(x,y) = y \in x$$ is _functional_ as required by the axiom
+schema of replacement which states that for every functional predicate
+$$P(x,y)$$ we can form the set $$\{y \in Y \mid P(x,y) \wedge x \in X\}$$. In
+words, the range of a function with domain being a set is a set itself. 
+
+As a side note for the expert who may be reading, this statement is actually
+provable inside the logic of any elementary topos. 
+
+However, the same statement is not provable without assuming uniqueness which is
+admittedly rather restrictive for our aim. 
+
+Hence the statement 
+$$
+\frac{\forall A \in \mathcal{A} \exists x. x \in A_i}{\exists ! f : \mathcal{A} \to \bigcup \mathcal{A}. \forall A_i \in \mathcal{A}. f(A_i) \in A_i }
+$$
+has to be accepted as an axiom.  
+
 
 ### Conclusions 
-Hopefully this untangles some confusion around the axiom of choice.
-
-On the other hand, AoC is derivable in Type Theory simply because we have access to the proof that for every $$x$$ there exists a $$y$$ such that $$R(x,y)$$. But the reason why there exists only one is because inhabitants of the dependent product $$\forall$$ are functions already.  
+The AC is derivable in type theory simply because we have access to the proof
+that for every $$x$$ there exists a $$y$$ such that $$R(x,y)$$. But the reason
+why there exists only one is because inhabitants of the dependent product
+$$\forall$$ are functions already.
 
 See the code below. 
 
 {% highlight agda %}
 choice : ∀ (A B : Set) → ∀ (R : A →  B → Set) → (∀ (x : A) → Σ B (λ y → R x y)) → Σ (A → B) (λ f → ∀ x → R x (f x))
-choice A B R r = (λ x →  proj₁ (r x)) , (λ x → proj₂ (r x)) 
+choice A B R r = (λ x →  proj₁ (r x)) , (λ x → proj₂ (r x))
 {% endhighlight %}
 
-If you have any comment about this please feel free to drop me an email or something I would very happy to know more (especially if I said something wrong).  
+If you have any comment about this please feel free to drop me an email or
+something I would very happy to know more (especially if I said something
+wrong). 
 
 ###
