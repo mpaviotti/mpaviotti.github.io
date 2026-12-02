@@ -157,8 +157,8 @@ $$\text{choice}$$ of the following type:
 
 $$
 \begin{align*}
-    \text{choice} & : \Pi (A\, B : \textbf{Set}) (R : A \to B \to \textbf{Set}) (\Pi (x : A). \Sigma\, B\, (\lambda y. R\, x\, y))\\ 
-    & \to \Sigma (A \to B) (\lambda f. \Pi (x : A). f x)
+    \text{choice} & : \Pi (A\, B : \textbf{Set}) (R : A \to B \to \textbf{Set}) (\Pi (x : A). \Sigma\, B\, (\lambda y. R\, x\, y)) \to \\ 
+    &  \Sigma (A \to B) (\lambda f. \Pi (x : A). f x)
 \end{align*}
 $$
 
@@ -176,5 +176,3 @@ this is because the logic is _constructive_ rather than just intuitionistic.
 If you have any comment about this please feel free to drop me an email or
 something I would very happy to know more (especially if I said something
 wrong). 
-
-###
