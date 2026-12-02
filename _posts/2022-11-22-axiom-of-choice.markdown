@@ -151,12 +151,13 @@ $$
 has to be accepted as an axiom. 
 
 
-### The Type Theoretical AC  
-The AC is derivable in type theory. In fact, we can write a program (or a proof) $$\text{choice}$$ of the following type:
+### The Type Theoretical AC
+The AC is derivable in type theory. In fact, we can write a program (or a proof)
+$$\text{choice}$$ of the following type:
 
 $$
 \begin{align*}
-    \text{choice} & : \Pi (A B : \textbf{Set}) (R : A \to B \to \textbf{Set}) (\Pi (x : A). \Sigma B (\lambda y. R x y))\\ 
+    \text{choice} & : \Pi (A\, B : \textbf{Set}) (R : A \to B \to \textbf{Set}) (\Pi (x : A). \Sigma\, B\, (\lambda y. R\, x\, y))\\ 
     & \to \Sigma (A \to B) (\lambda f. \Pi (x : A). f x)
 \end{align*}
 $$
@@ -166,8 +167,11 @@ $$ (\lambda x. \pi_1 (r x), \lambda x. \pi_2 ( r x ))$$.  Here $$r$$ is a proof
 that  for every $$x : A$$ returns an element of $$B$$ and because this is a
 function already when we go and construct $$f$$ we are essentially using $$r$$. 
 
-So is the AC needed because ZF is classical? not really. Without the AC, ZF is intuitionistic in the sense that it rejects the excluded middle.
-The difference between $$\exists x \in A. P(x)$$ and $$\Sigma x : A. P(x)$$ is that in the latter the logic provides a witness $$x : A $$ _and_ a proof of $$P(x)$$ and this is because the logic is _constructive_ rather than just intuitionistic. 
+So is the AC needed because ZF is classical? not really. Without the AC, ZF is
+intuitionistic in the sense that it rejects the excluded middle.  The difference
+between $$\exists x \in A. P(x)$$ and $$\Sigma x : A. P(x)$$ is that in the
+latter the logic provides a witness $$x : A $$ _and_ a proof of $$P(x)$$ and
+this is because the logic is _constructive_ rather than just intuitionistic. 
 
 If you have any comment about this please feel free to drop me an email or
 something I would very happy to know more (especially if I said something
