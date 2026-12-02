@@ -155,7 +155,10 @@ has to be accepted as an axiom.
 The AC is derivable in type theory. In fact, we can write a program (or a proof) $$\text{choice}$$ of the following type:
 
 $$
-\text{choice} : \Pi (A B : \textbf{Set}) (R : A \to B \to \textbf{Set}) (\Pi (x : A). \Sigma B (\lambda y. R x y)) \to \Sigma (A \to B) (\lambda f. \Pi (x : A). f x)
+\begin{align*}
+    \text{choice} & : \Pi (A B : \textbf{Set}) (R : A \to B \to \textbf{Set}) (\Pi (x : A). \Sigma B (\lambda y. R x y))\\ 
+    & \to \Sigma (A \to B) (\lambda f. \Pi (x : A). f x)
+\end{align*}
 $$
 
 To construct the proof term assume $$A,B, R, r$$ and then construct a proof term
