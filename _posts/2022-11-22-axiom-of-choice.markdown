@@ -20,28 +20,31 @@ What it seems to be an easy problem to solve is in fact not something we can do
 within Zermelo-Fraenkel set theory (ZF) without the so-called _axiom of choice_
 (AC) which postulates the existence of such as set. 
 
-Some people would blame this on the existential quantifier being somewhat
-"classical" and  not really giving you a witness as in intuitionistic logic.
-I heard a few times, in fact, the phrase "the existential quantifier gives you an
+What sometimes you may hear is that "the existential quantifier gives you an
 element satisfying the predicate but does not really tell you what element that
-is". However,  this is in my opinion a misleading sentence.
+is". This is, in my opinion, a misleading sentence describing a somewhat secondary problem with with choice
+and leading the audience to think that choice is somehow connected with intuitionism/constructivism. 
 
-While it is true that in classical logic a proof of existence may not require us
-to exhibit a witness, 
-but that does not mean we cannot extract "a" witness from an existential statement.  
-What I mean here is that we may prove the proposition $$\exists x. P(x)$$ by
-proving instead $$\neg \forall x. \neg P(x)$$.  The proof of the latter
-statement may not require us to give a witness $$x$$ such that $$P(x)$$.
-However, once the classical truth of the predicate $$\exists x. P(x)$$ has been
-established --- by whatever means --- we can use existential elimination and
-obtain an object $$a$$ such that $$P(a)$$. Whether this should be allowed or not
-is a matter for another time. What  matters here is that existential elimination
-gives us always a witness regardless of whether this has been produced by a
-proof or not. 
+Consider the existential predicate 
 
-The problem of constructing a choice set is more connected with the fact that, in general 
+$$
+\exists x. P(x).
+$$
 
-- we need to apply an infinite amount of existential eliminations, but proofs are finite!
+The excluded third (or excluded middle) $$P \vee \neg P$$ is only one of the
+axioms that would allow one to prove the statement without exhibiting a witness.
+Generally speaking, there are many axioms that would allow one to prove the
+statement without the need of providing any witness at all.
+
+This, however, does not affect our ability --- once the statement is proved ---
+of extracting  an object $$a$$ such that $$P(a)$$.
+
+
+The problem of constructing a choice set is more connected with *infinity*. In general, if the collection of sets is infinite  
+
+> we would need to apply an infinite amount of existential eliminations to collect the elements for each set
+
+however, but proofs ought to be finite objects.
 
 This would not be a problem if we knew that the existential chose a unique
 element out of each set. In other words, if each set had some kind of structure,
@@ -49,12 +52,15 @@ like a _well-ordering_ that would allow us to single out one unique element out
 of the set then we would be able to define the set of all of these elements.
 The problem is: 
 
-- in general, sets do not allow us to single out a specific element 
+> in general, sets do not allow us to single out a specific element.
 
-So there are two issues here: one has to do with *infinity* the other has to do with *uniqueness*.
+And this is what the sentence I mentioned at the beginning may refer to.  So
+there are two issues here: one has to do with *infinity* the other has to do
+with *uniqueness*.
 
 The argument that I will make at the end is that in a constructive type theory
-these are built-in simply because of the way we define predicates (as functions!).  
+both *infinity* and *uniqueness* are built-in, but simply because we define
+predicates as functions!. 
 
 ### Finite Choice
 With finite collections of sets there is no issue. 
