@@ -176,8 +176,8 @@ $$\text{choice}$$ of the following type:
 
 $$
 \begin{align*}
-    \text{choice} & : \Pi (A\, B : \textbf{Set}) (R : A \to B \to \textbf{Set}) (\Pi (x : A). \Sigma\, B\, (\lambda y. R\, x\, y)) \to \\ 
-    &  \Sigma (A \to B) (\lambda f. \Pi (x : A). f x)
+    \text{choice} & : \Pi (A\, B : \textbf{Set}) (R : A \to B \to \textbf{Set}) (\Pi (x : A). \Sigma\, (y : B)\, R\, x\, y) \to \\ 
+    &  \Sigma (f : A \to B) \Pi (x : A). R x (f x)
 \end{align*}
 $$
 
