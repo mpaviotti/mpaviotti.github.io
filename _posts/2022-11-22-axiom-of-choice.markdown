@@ -172,27 +172,29 @@ which needs to be postulated in ZF.
 
 
 ### The Type Theoretical AC
-We are going to show that the AC is derivable in type theory. In fact, we can write a program (or a proof)
-$$\text{choice}$$ of the following type:
+We are going to show that the AC is derivable in type theory.
+First we assume a family $$A : I \to \mathsf{Set}$$ of non-empty types. This corresponds to an inhabitation of the following type: 
 
 $$
-\begin{align*}
-    \text{choice} & : \Pi (A\, B : \textbf{Set}) (R : A \to B \to \textbf{Set}) (\Pi (x : A). \Sigma\, (y : B)\, R\, x\, y) \to \\ 
-    &  \Sigma (f : A \to B) \Pi (x : A). R x (f x)
-\end{align*}
+p : \Pi_{i : I} \Sigma_{(x : A(i))} 1
 $$
 
-To construct the proof term first assume $$A,B, R, r$$. The term $$r$$ essentially states that  and then construct a proof term
-$$ (\lambda x. \pi_1 (r x), \lambda x. \pi_2 ( r x ))$$.  Here $$r$$ is a proof
-that  for every $$x : A$$ returns an element of $$B$$ and because this is a
-function already when we go and construct $$f$$ we are essentially using $$r$$. 
+This reads as _for every index $$i$$ there is an element $$x : A(i)$$_. This
+element does not need to have any specific property, thus any element would do. 
 
-So is the AC needed because ZF is classical? not really. Without the AC, ZF is
-intuitionistic in the sense that it rejects the excluded middle.  The difference
-between $$\exists x \in A. P(x)$$ and $$\Sigma x : A. P(x)$$ is that in the
-latter the logic provides a witness $$x : A $$ _and_ a proof of $$P(x)$$ and
-this is because the logic is _constructive_ rather than just intuitionistic. 
+Then we need to state there exists a function such that for every $$A_i$$ gives
+back an element $$x : A(i)$$. The following type states precisely that: 
 
-If you have any comment about this please feel free to drop me an email or
-something I would very happy to know more (especially if I said something
-wrong). 
+$$
+\Pi_{i \in I} A(i)
+$$
+
+The proof of this statement is obtained by just assuming an index $$i$$ and then applying it to the proof $$p$$ and taking the first component of the constructive existential $$\Sigma$$: 
+
+$$
+\lambda i. \pi_1(p(i))
+$$
+ 
+So here I'd like to conclude by pointing out that the reason why this works is
+because the proof $$p$$ is already a function mapping an infinite "set" of
+indices to a witness of $$A(i)$$. Thus there is no obligation to prove the result is a function. 
