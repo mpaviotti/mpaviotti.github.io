@@ -11,10 +11,11 @@ tags:
 Assume you have an infinite collection of non-empty sets $$\mathcal{A}$$
 
 $$
-\mathcal{A} = A_0, A_1, A_2, \dots, 
+\mathcal{A} = \{A_0, A_1, A_2, \dots,\} 
 $$
 
-We would like to _choose_ an element from each of these sets and put then into a new set $$B$$.
+We would like to _choose_ an element from each of these sets and put then into a
+new set $$B$$.
 
 What it seems to be an easy problem to solve is in fact not something we can do
 within Zermelo-Fraenkel set theory (ZF) without the so-called _axiom of choice_
@@ -22,8 +23,9 @@ within Zermelo-Fraenkel set theory (ZF) without the so-called _axiom of choice_
 
 What sometimes you may hear is that "the existential quantifier gives you an
 element satisfying the predicate but does not really tell you what element that
-is". This is, in my opinion, a misleading sentence describing a somewhat secondary problem with with choice
-and leading the audience to think that choice is somehow connected with intuitionism/constructivism. 
+is". This is, in my opinion, a misleading sentence describing a somewhat
+secondary problem with choice and leading the audience to think that choice is
+somehow connected with intuitionism/constructivism. 
 
 Consider the existential predicate 
 
@@ -39,8 +41,8 @@ statement without the need of providing any witness at all.
 This, however, does not affect our ability --- once the statement is proved ---
 of extracting  an object $$a$$ such that $$P(a)$$.
 
-
-The problem of constructing a choice set is more connected with *infinity*. In general, if the collection of sets is infinite  
+The problem of constructing a choice set is more connected with *infinity*. In
+general, if the collection of sets is infinite 
 
 > we would need to apply an infinite amount of existential eliminations to collect the elements for each set
 
@@ -63,14 +65,13 @@ both *infinity* and *uniqueness* are built-in, but simply because we define
 predicates as functions!. 
 
 ### Finite Choice
-With finite collections of sets there is no issue. 
-Consider one non-empty set $$A$$. Formally $$A \neq \emptyset$$,
-then by definition $$\exists x. x \in A$$.  Using existential elimination, we
-can introduce a fresh variable $$a$$ and say that $$a \in A$$. The task is thus
-concluded since $$B = \{(a)\}$$ is well-defined and the choice function is $$f = \{(A,a)\}$$.  
+Consider now one non-empty set $$A \neq \emptyset$$, then by definition
+$$\exists x. x \in A$$.  Using existential elimination we can introduce a fresh
+variable $$a$$ and say that $$a \in A$$. The task is now concluded since $$B =
+\{a\}$$ is clearly well-defined and the choice function can be straightforwardly defined as well as $$f = \{(A,a)\}$$. 
 
-Now assume we have two sets $$A_0$$ and $$A_1$$ non-empty. By definition this means
-$$\exists x . x \in A \wedge \exists y. y \in B$$.  Using the rules of
+Now assume we have two sets $$A_0$$ and $$A_1$$ non-empty. By definition this
+means $$\exists x . x \in A \wedge \exists y. y \in B$$.  Using the rules of
 first-order logic we can derive $$\exists x, y. (x \in A \wedge y \in B)$$. By
 logical deduction we know there is  an element $$a \in A$$ and an element $$b
 \in B$$, so we can construct the set 
@@ -92,9 +93,7 @@ obtain a finite set of elements in $$\bigcup \mathcal{A}$$.
 - ... 
 - Choose $$x_n \in A_n$$
 
-This corresponds to a finite sequence of applications of existential
-elimination. It could in fact be rather large, yet in a finite amount of
-steps we can construct the set 
+Depending on $$n$$ this could be indeed a rather long - yet finite - amount elimination steps yielding the following choice function: 
 
 $$
 f = \{(A_1, x_1), (A_2, x_2), (A_3, x_3), \dots, (A_n, x_n)\}.
@@ -112,9 +111,9 @@ Consider now a (countable, for simplicity) infinite family
 
 $$\mathcal{A} = (A_i)_{i \in \mathbb{N}}$$.  
 
-In this case, _it is simply not possible in logic to perform infinitely many
+In this case, it is simply not possible to perform infinitely many
 existential eliminations followed by infinitely many applications of pairing in
-a finite proof_. 
+a finite proof. 
 
 A first naive attempt is to use the axiom of comprehension:
 
@@ -125,8 +124,8 @@ be more than one $$x$$ for each $$A_i$$. In particular, that for each $$x \in
 A_i$$ we have a **unique** $$x \in A_i$$.
 
 The issue is essentially that when $$\mathcal{A}$$ is not finite, we cannot simply *write
-down* the set $$B$$ or $$f$$ by hand. Instead we have to create a formula and then use set
-comprehension.  However, there is no formula of the form
+down* the set $$B$$ or $$f$$ by hand. Instead we have to create a formula and then use the axiom schema of separation.  
+In other words, there is no formula of the form
 
 $$(A_0,x_0) \in f \wedge (A_1,x_1) \in f \wedge \dots \wedge (A_n, x_n) \in f \wedge \dots \}$$
 
@@ -139,7 +138,7 @@ $$
 \mathcal{A} = (A_i,\le_i)_i\in I
 $$
 
-In this case we can simply create a set $$B$$ by picking for each set $$A_i$$ the smalles element: 
+In this case we can simply create a set $$B$$ by picking for each set $$A_i$$ the smallest element: 
 
 $$
 B = \{x_i \mid x_i \in A_i \wedge \mathsf{least}(A_i, x_i) \}
