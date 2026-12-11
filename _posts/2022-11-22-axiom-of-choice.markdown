@@ -141,9 +141,10 @@ $$
 In this case we can simply create a set $$B$$ by picking for each set $$A_i$$ the smallest element: 
 
 $$
-B = \{x_i \mid x_i \in A_i \wedge \mathsf{least}(A_i, x_i) \}
+B = \{x_i \in \bigcup \mathcal{A}\mid x_i \in A_i \wedge \mathsf{least}(A_i, x_i) \}
 $$
-where $$\mathsf{least}(A_i, x_i) = \forall y \in A_i. x_i \le y \}$$. Because of the well-ordering on sets, we know that for each $$A_i$$ there is a unique smallest element. 
+
+where $$\mathsf{least}(A_i, x_i) = \forall y \in A_i. x_i \le y $$. Because of the well-ordering on sets, we know that for each $$A_i$$ there is a unique smallest element. 
 Hence the mapping $$A_i \mapsto x_i$$ not only is well-defined but it is a function. 
 
 This is similar to requiring that there is a predicate $$P_i$$ such that 
