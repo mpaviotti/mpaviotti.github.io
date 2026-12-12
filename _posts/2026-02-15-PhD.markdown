@@ -93,28 +93,34 @@ colleagues as well and make a considered judgment about how to steer their
 research. 
 
 
-# 🧠 The Harsh Truth about University Degrees
+# 🧠 The Harsh Truth about University Degrees and AI
 
-I am going to be very direct here, but frank! As an undergrad student you are
-considered a customer to the university and the university is essentially your
-service provider which heavily relies on student numbers for its own survival.
-This places the undergrad student at the centre of the attention allowing
-students to often get their own way when it comes to grades, homework
-assignments and exams. 
+I am going to be very frank. As an undergrad student you are considered a
+customer to the university and the university is essentially your service
+provider. 
 
-This changes drastically the moment the student does not pay the institution
-anymore, but the institution pays the student to do research. Suddenly, you don't have all the rights you had before and you are going to have way more pressure on you than you have ever experienced so far. This adds another layer of difficulty when transitioning from the B.Sc/M.Sc.  
+The moment you become a PhD student the institution will expect considerably
+more of you.  Suddenly, you don't have all the rights you had before and you are
+going to have way more pressure on you than you ever have experienced so far. 
 
-This is acerbated by the fact the AI is currently causing disruption across the
-whole sector and universities don't yet know how to deal with it.  
-The AI is a really good *stochastic parrot* --- good a regurgitating information
---- but not really good at creating new. As a result, the disruption is --- for
-now --- circumscribed in the undergrad degrees where it's easier to use it to
-solve homework assessment, group projects and theses. 
+This is acerbated by the AI-factor; 20 years ago a 5 year degree in CS was still reasonably challenging. Nowadays, we do not even know if the candidate knows what's in their thesis.  
+The fact that institutions allow students to submit AI-generated assessments and
+theses makes **candidates less trained to work critically**. 
 
-In essence the AI has made **undergraduates less trained to work critically**
-which makes it harder for them to transition to a degree that requires a more
-creativity, focus and sustained pace. 
+My view is that the mounting pressure of universities to publish will push
+academics into using more and more AI to produce papers. However, while a
+certain level of automation is mildly accepted within academic circles, outright
+generation of papers is still very frowned upon. 
+
+It is rather disheartening that all the work nowadays can be called into
+question on the suspicion of being AI-generated, but this is already a reality.
+Ten years ago you could read a bad thesis and you could still say "well, at
+least they wrote it themselves" nowadays every thesis could have been
+AI-generated in which case is not even worth reading. 
+
+I'd like to think that in the end those who will survive this revolution are
+going to be those who are trained to think critically and recognise good ideas
+from bad ones. 
 
 # 🌍 Moving abroad
 
