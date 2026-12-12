@@ -7,6 +7,12 @@ tags:
   - foundations 
 ---
 
+When someone explains the problem of choice I sometimes hear "the existential
+quantifier gives you an element satisfying the predicate but does not really
+tell you what element that is". The problem I have with this sentence  is that
+it leads the audience to think that the there is a problem with the existential
+quantifier being somewhat not as constructive as we would like it to be. 
+The problem is not that the Zermelo-Fraenkel set theory (ZF) is classical (is not!) the problem has more to do with infinity and uniqueness. 
 
 Assume you have an infinite collection of non-empty sets $$\mathcal{A}$$
 
@@ -14,38 +20,21 @@ $$
 \mathcal{A} = \{A_0, A_1, A_2, \dots,\} 
 $$
 
-We would like to _choose one_ element from each of these sets and put then into
-a new set $$B$$.
+In order to construct a choice function $$f$$ such that for each $$A_i$$ we have $$f(A_i) \in A_i$$ we need to be able to  _choose one_ element from each $$A_i$$ and collect them into one set. 
 
-What it seems to be an easy problem to solve is in fact not something we can do
-within Zermelo-Fraenkel set theory (ZF) without the so-called _axiom of choice_
-(AC) which postulates the existence of such as set. 
-
-What sometimes you may hear is that "the existential quantifier gives you an
-element satisfying the predicate but does not really tell you what element that
-is". This sentence is referring to the inability of being able to choose a
-single element out of a set, however it is, in my opinion, a bit misleading
-because it leads the audience to think that the there is a problem with the
-existential quantifier being somewhat not as constructive as we would like it to
-be. 
-
-Consider the existential predicate 
+The problem of doing so has little to do with the existential quantifier. In fact, any proof of the statement 
 
 $$
 \exists x. P(x).
 $$
 
-The excluded third (or excluded middle) $$P \vee \neg P$$ is only one of the
-axioms that would allow one to prove the statement without exhibiting a witness.
-Generally speaking, there are many axioms that would allow one to prove the
-statement without the need of providing any witness at all.
-
-This, however, does not affect our ability --- once the statement is proved ---
-of extracting  an object $$a$$ such that $$P(a)$$.
+yields an object $$c$$ such that $$P(c)$$ via existential elimination. This
+regardless of whether the logic is classical or not. In fact, even if you assume the law of the excluded third (or
+excluded middle) $$P \vee \neg P$$ and prove $$\exists x. P(x)$$ without providing a witness we would be able to apply existential elimination and obtain the object we need. In fact, the excluded third is only one of the axioms we can use to prove the statement without providing a witness. 
 
 The problem of constructing a choice set is more connected with *infinity* and
-the _axiom schema of separation_. This axiom says that given a formula
-$$\varphi$$ in first-order logic on a set $$A$$ we can construct a set 
+the _axiom schema of separation_. This axiom says that for every first-order formula there is a corresponding set; the set of all elements satisfying the given a formula. 
+In particular,  let $$\varphi$$ be a formula in first-order logic on a set $$A$$ then we can construct the set 
 
 $$
 B = \{x \in A \mid \varphi(x)\}.
