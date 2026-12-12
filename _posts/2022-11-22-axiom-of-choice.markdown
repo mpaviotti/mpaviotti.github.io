@@ -126,29 +126,32 @@ However, it is not clear why  $$f$$ should be a function at all since there may
 be more than one $$x$$ for each $$A_i$$. In particular, that for each $$x \in
 A_i$$ we have a **unique** $$x \in A_i$$.
 
-The issue is essentially that when $$\mathcal{A}$$ is not finite, we cannot simply *write
-down* the set $$B$$ or $$f$$ by hand. Instead we have to create a formula and then use the axiom schema of separation.  
-In other words, there is no formula of the form
+The issue is essentially that when $$\mathcal{A}$$ is not finite, we cannot
+simply *write down* the set $$B$$ or $$f$$ by hand. Instead we have to create a formula and then use the axiom schema of separation. In other words, there is no formula of the form
 
 $$(A_0,x_0) \in f \wedge (A_1,x_1) \in f \wedge \dots \wedge (A_n, x_n) \in f \wedge \dots \}$$
 
 since formulas and proofs are finite objects. 
 
 ### Uniqueness
-Consider now an infinite collection of well-ordered sets, that is sets where the is a well-founded total order between their elements.
+Consider now an infinite collection of well-ordered sets, that is sets where the
+is a well-founded total order between their elements.
 
 $$
 \mathcal{A} = (A_i,\le_i)_i\in I
 $$
 
-In this case we can simply create a set $$B$$ by picking for each set $$A_i$$ the smallest element: 
+In this case we can simply create a set $$B$$ by picking for each set $$A_i$$
+the smallest element: 
 
 $$
 B = \{x_i \in \bigcup \mathcal{A}\mid x_i \in A_i \wedge \mathsf{least}(A_i, x_i) \}
 $$
 
-where $$\mathsf{least}(A_i, x_i) = \forall y \in A_i. x_i \le y $$. Because of the well-ordering on sets, we know that for each $$A_i$$ there is a unique smallest element. 
-Hence the mapping $$A_i \mapsto x_i$$ not only is well-defined but it is a function. 
+where $$\mathsf{least}(A_i, x_i) = \forall y \in A_i. x_i \le y $$. Because of
+the well-ordering on sets, we know that for each $$A_i$$ there is a unique
+smallest element.  Hence the mapping $$A_i \mapsto x_i$$ not only is
+well-defined but it is a function. 
 
 This is similar to requiring that there is a predicate $$P_i$$ such that 
 
@@ -156,8 +159,9 @@ $$
 \forall A_i\in \mathcal{A}\, \exists ! x_i. x_i \in A_i \wedge P(A_i, x_i)
 $$
 
-This is sometimes called a "functional" predicate because it induces a function. 
-In fact, the following derivation is provable in ZF (and technically in every elementary topos): 
+This is sometimes called a "functional" predicate because it induces a function.
+In fact, the following derivation is provable in ZF (and technically in every
+elementary topos): 
 
 $$
 \frac{\forall x \in X\, \exists ! y\in Y. P(x, y)}{\exists !f : A\to B. P(x, f(x))}.
@@ -165,13 +169,25 @@ $$
 
 
 ### The AC 
-The axiom of choice is then the following statement: 
+
+Given any collection $$\mathcal{A} = (A_i)_{i \in I}$$, the axiom of choice is
+formulated as follows: 
 
 $$
-\frac{\forall A \in \mathcal{A}, \exists x. x \in A_i}{\exists f : \mathcal{A} \to \bigcup \mathcal{A}. \forall A_i \in \mathcal{A}. f(A_i) \in A_i }
+\forall i \in I. A_i \neq \emptyset}{\exists f : \mathcal{A} \to \bigcup \mathcal{A}. \forall A_i \in \mathcal{A}. f(A_i) \in A_i }
 $$
 
-which needs to be postulated in ZF. 
+However, instead of asking explicitly for a function the usual formulation is
+given in terms of the infinite product of sets, $\Pi_{i \in I} A_i. 
+
+$$
+(\forall i \in I. A_i \neq \emptyset) \Rightarrow (\Pi_{i \in I} A_i) \neq \emptyset.
+$$
+
+Asking the the infinite product be non-empty is the same as asking that there is
+a function $f : I \to \bicup \mathcal{A}$$ such that $$f(i) \in A_i$$ which is
+actually the definition of infinite product. 
+
 
 
 ### The Type Theoretical AC
@@ -192,7 +208,9 @@ $$
 \Pi_{i \in I} A(i)
 $$
 
-The proof of this statement is obtained by just assuming an index $$i$$ and then applying it to the proof $$p$$ and taking the first component of the constructive existential $$\Sigma$$: 
+The proof of this statement is obtained by just assuming an index $$i$$ and then
+applying it to the proof $$p$$ and taking the first component of the
+constructive existential $$\Sigma$$: 
 
 $$
 \lambda i. \pi_1(p(i))
@@ -200,4 +218,21 @@ $$
  
 So here I'd like to conclude by pointing out that the reason why this works is
 because the proof $$p$$ is already a function mapping an infinite "set" of
-indices to a witness of $$A(i)$$. Thus there is no obligation to prove the result is a function. 
+indices to a witness of $$A(i)$$. Thus there is no obligation to prove the
+result is a function. 
+
+Interestingly, there is a more general version of AC. Assume $$I : \mathsf{Set}, A : I \to
+\mathsf{Set}$$ and $$ B : \Pi_{i : I} A(i) \to \mathsf{Set}$$.  Here $$A$$ is
+our family of types (vs sets) and $$B$$ is a type dependent on $$i$$ and
+elements of $$A(i)$$. This could be for example a predicate stating that
+$$A(i)$$ is empty. Then choice is formulated in term of a distributive law 
+
+$$
+\Pi_{i : I} \Sigma_{a : A(i)} B(i,a) \simeq \Sigma_{f : \Pi_{i :I} A(i)} \Pi_{i : I} B (i, f(i)). 
+$$
+
+This essentially says that (from left to right) if for each $$i : I$$ there is
+one element $$a : A(i)$$ satisfying $$B$$ then there exists a choice function.
+Again here the assumption is using a dependent product which has the notion of
+function already built-in so this equivalence is kind of obvious in type theory
+because the assumption is simply stronger than the one in set theory. 
