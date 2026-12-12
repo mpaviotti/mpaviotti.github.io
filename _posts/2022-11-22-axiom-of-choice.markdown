@@ -14,8 +14,7 @@ $$
 \mathcal{A} = \{A_0, A_1, A_2, \dots,\} 
 $$
 
-We would like to _choose_ an element from each of these sets and put then into a
-new set $$B$$.
+We would like to _choose one_ element from each of these sets and put then into a new set $$B$$.
 
 What it seems to be an easy problem to solve is in fact not something we can do
 within Zermelo-Fraenkel set theory (ZF) without the so-called _axiom of choice_
@@ -23,9 +22,7 @@ within Zermelo-Fraenkel set theory (ZF) without the so-called _axiom of choice_
 
 What sometimes you may hear is that "the existential quantifier gives you an
 element satisfying the predicate but does not really tell you what element that
-is". This is, in my opinion, a misleading sentence describing a somewhat
-secondary problem with choice and leading the audience to think that choice is
-somehow connected with intuitionism/constructivism. 
+is". This sentence is referring to the inability of being able to choose a single element out of a set, however it is, in my opinion, a bit misleading because it leads the audience to think that the there is a problem with the existential quantifier being somewhat not as constructive as we would like it to be. 
 
 Consider the existential predicate 
 
@@ -41,24 +38,24 @@ statement without the need of providing any witness at all.
 This, however, does not affect our ability --- once the statement is proved ---
 of extracting  an object $$a$$ such that $$P(a)$$.
 
-The problem of constructing a choice set is more connected with *infinity*. In
-general, if the collection of sets is infinite 
+The problem of constructing a choice set is more connected with *infinity* and the _axiom schema of separation_. This axiom says that given a formula $$\varphi$$ in first-order logic on a set $$A$$ we can construct a set 
+
+$$
+B = \{x \in A \mid \varphi(x)\}.
+$$
+
+However, if the collection of sets $$\mathcal{A}$$ is infinite 
 
 > we would need to apply an infinite amount of existential eliminations to collect the elements for each set
 
-however, but proofs ought to be finite objects.
+and then construct a syntactically infinite formula of infinite arity, however, this formula cannot exist since formulas and proofs are finite objects.
 
-This would not be a problem if we knew that the existential chose a unique
-element out of each set. In other words, if each set had some kind of structure,
-like a _well-ordering_ that would allow us to single out one unique element out
-of the set then we would be able to define the set of all of these elements.
-The problem is: 
+This would not be a problem if we knew that existential elimination chose a unique
+element out of each set. In other words, if each set had some kind of structure, like a _well-ordering_ that would allow us to single out one particular element then constructing a set $$B$$ as required would not be a problem. However, in general 
 
-> in general, sets do not allow us to single out a specific element.
+> sets do not allow us to single out a specific element.
 
-And this is what the sentence I mentioned at the beginning may refer to.  So
-there are two issues here: one has to do with *infinity* the other has to do
-with *uniqueness*.
+And this is what the sentence I mentioned at the beginning may refer to.  So there are two issues here: one has to do with *infinity* the other has to do with *uniqueness*.
 
 The argument that I will make at the end is that in a constructive type theory
 both *infinity* and *uniqueness* are built-in, but simply because we define
@@ -109,7 +106,9 @@ sets is finite.
 ### Infinite Choice
 Consider now a (countable, for simplicity) infinite family 
 
-$$\mathcal{A} = (A_i)_{i \in \mathbb{N}}$$.  
+$$
+\mathcal{A} = (A_i)_{i \in \mathbb{N}}. 
+$$
 
 In this case, it is simply not possible to perform infinitely many
 existential eliminations followed by infinitely many applications of pairing in
