@@ -14,7 +14,8 @@ $$
 \mathcal{A} = \{A_0, A_1, A_2, \dots,\} 
 $$
 
-We would like to _choose one_ element from each of these sets and put then into a new set $$B$$.
+We would like to _choose one_ element from each of these sets and put then into
+a new set $$B$$.
 
 What it seems to be an easy problem to solve is in fact not something we can do
 within Zermelo-Fraenkel set theory (ZF) without the so-called _axiom of choice_
@@ -22,7 +23,11 @@ within Zermelo-Fraenkel set theory (ZF) without the so-called _axiom of choice_
 
 What sometimes you may hear is that "the existential quantifier gives you an
 element satisfying the predicate but does not really tell you what element that
-is". This sentence is referring to the inability of being able to choose a single element out of a set, however it is, in my opinion, a bit misleading because it leads the audience to think that the there is a problem with the existential quantifier being somewhat not as constructive as we would like it to be. 
+is". This sentence is referring to the inability of being able to choose a
+single element out of a set, however it is, in my opinion, a bit misleading
+because it leads the audience to think that the there is a problem with the
+existential quantifier being somewhat not as constructive as we would like it to
+be. 
 
 Consider the existential predicate 
 
@@ -38,24 +43,33 @@ statement without the need of providing any witness at all.
 This, however, does not affect our ability --- once the statement is proved ---
 of extracting  an object $$a$$ such that $$P(a)$$.
 
-The problem of constructing a choice set is more connected with *infinity* and the _axiom schema of separation_. This axiom says that given a formula $$\varphi$$ in first-order logic on a set $$A$$ we can construct a set 
+The problem of constructing a choice set is more connected with *infinity* and
+the _axiom schema of separation_. This axiom says that given a formula
+$$\varphi$$ in first-order logic on a set $$A$$ we can construct a set 
 
 $$
 B = \{x \in A \mid \varphi(x)\}.
 $$
 
-However, if the collection of sets $$\mathcal{A}$$ is infinite 
+The problem is thus to construct a formula $$\varphi$$ suitable for our needs, however
+now the issue is that in order to construct it  
 
 > we would need to apply an infinite amount of existential eliminations to collect the elements for each set
 
-and then construct a syntactically infinite formula of infinite arity, however, this formula cannot exist since formulas and proofs are finite objects.
+and then construct a syntactically infinite formula. This is however not possible since 
+formulas and proofs need to be  finite objects.
 
-This would not be a problem if we knew that existential elimination chose a unique
-element out of each set. In other words, if each set had some kind of structure, like a _well-ordering_ that would allow us to single out one particular element then constructing a set $$B$$ as required would not be a problem. However, in general 
+This would not be a problem if we knew that existential elimination chose a
+unique element out of each set. In other words, if each set had some kind of
+structure, like a _well-ordering_ that would allow us to single out one
+particular element then constructing a set $$B$$ as required would not be a
+problem. However, in general 
 
 > sets do not allow us to single out a specific element.
 
-And this is what the sentence I mentioned at the beginning may refer to.  So there are two issues here: one has to do with *infinity* the other has to do with *uniqueness*.
+And this is what the sentence I mentioned at the beginning may refer to.  So
+there are two issues here: one has to do with *infinity* the other has to do
+with *uniqueness*.
 
 The argument that I will make at the end is that in a constructive type theory
 both *infinity* and *uniqueness* are built-in, but simply because we define
@@ -65,7 +79,8 @@ predicates as functions!.
 Consider now one non-empty set $$A \neq \emptyset$$, then by definition
 $$\exists x. x \in A$$.  Using existential elimination we can introduce a fresh
 variable $$a$$ and say that $$a \in A$$. The task is now concluded since $$B =
-\{a\}$$ is clearly well-defined and the choice function can be straightforwardly defined as well as $$f = \{(A,a)\}$$. 
+\{a\}$$ is clearly well-defined and the choice function can be straightforwardly
+defined as well as $$f = \{(A,a)\}$$. 
 
 Now assume we have two sets $$A_0$$ and $$A_1$$ non-empty. By definition this
 means $$\exists x . x \in A \wedge \exists y. y \in B$$.  Using the rules of

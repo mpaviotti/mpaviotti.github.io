@@ -6,7 +6,7 @@ tags:
   - PhD
 ---
 
-If you are here you are probably considering getting a PhD i Computer Science or
+If you are here you are probably considering getting a PhD in Computer Science or
 another topic. While a think this is a great idea(!) I would like you to take
 some time reading this page to make sure you understand the **advantages** as
 well as the **risks** involved in getting into a PhD program.
@@ -15,27 +15,29 @@ well as the **risks** involved in getting into a PhD program.
 
 # 🎓 What a PhD Really Is
 
-A PhD (Doctor of Philosophy) is rather different from anything you have probably
-experience so far in your B.Sc./M.Sc. in that it is a **research degree** and is
-focused on doing research as opposed to "just" learning existing knowledge.
-   
-As a PhD student you will not necessarily just study books an pass exams, but
-focus more on doing independent **original research**, **publishing and
-presenting** your findings and finally writing and defending a **doctoral
-thesis**.
+There is a stark difference between a **taught degree** and a **research
+degree**.  The former is about learning the material presented in lectures and
+passing a final exam, while the latter  focuses more on doing independent
+**original research**, **publishing and presenting** your findings and finally
+writing and defending a **doctoral thesis**.
 
-A central feature of a research degree is **failure**. More specifically, it is
-hard (but possible) to fail when you are doing something everyone knows how to
-do. On the other hand, it is very easy to fail when you're walking  on uncharted
-territory, as it were. 
+It is hard to fail a taught degree, the material is readily available to you on
+platforms like Moodle and all you have to do is .. well, learn it! On the other
+hand, in a research degree the main  theme is to *create new knowledge*. There
+is no book where this knowledge comes from, you have to come up with an idea,
+implement it, demonstrate its soundness and its relevance via the appropriate methodology set by
+the scientific method in your own specific area. 
+
+Having ideas is not that hard, but proving them correct, making them work and
+then convincing your own  peers that it is a valid idea is the hard task. You
+will **fail more than you will succeed**. 
 
 In all likelihood, you will spend time coming up with ideas that are wrong,
 theorems that turn out to be false and you will have to redo everything all over
 again. This means you have to be comfortable with the process of trying, failing
-and repeating again until you reach the end of the line.  You will probably
-spend more time failing than succeeding and this dragged on for long periods of
-time can be very frustrating and demotivating. 
+and repeating until you reach a fixed-point.  
 
+This dragged on for long periods of time can be very frustrating and demotivating. 
 This may create a breach in self confidence that makes you constantly doubt
 whether you are actually cut out for it. Some people do not overcome this and
 eventually quit. 
@@ -44,21 +46,16 @@ A lot of students either **underestimate the amount of work** required,
 **misunderstand** the rules of the game, choose the wrong **supervisor** or the
 wrong **topic**, or do not understand the **requirement for getting a PhD**.
 
-With this said, a PhD does not have necessarily to be a drag, it could actually
-be the best time of your life. This provided you make constant progress and
-deliver on the research in a timely manner.   
+With this said, a PhD does not have necessarily to be a drag. It could actually
+be the best time of your life, provided you make constant progress and deliver
+on the research in a timely manner. 
 
 # 🔥 Failure is Part of the Game   
 
-One of the most precious life lessons I learned from my PhD is that 
+Failure isn’t the outcome; it’s the **mechanism** through which you learn. 
+If you're not failing, you're not pushing your research hard enough. 
 
-*Failure happens when you try something new* 
-
-If anyone ever mocked or criticised you for having failed at something don't
-worry; **A hammer left in the shed never bends a nail.**. 
-
-Failure isn’t the outcome; it’s the **mechanism** through which you learn. Doing
-a PhD essentially means being wrong, uncertain, or behind for long periods of
+Doing a PhD essentially means being wrong, uncertain, or behind for long periods of
 times; perhaps months, perhaps years. This can be very stressful given the fact
 that time is limited, there is a thesis to write and time will be against you.
 All of this while your
@@ -74,37 +71,26 @@ excites you rather than frustrates you, then this path is for you.
 
 # 🫡 You are in Charge of your PhD! 
 
-The relationship with your supervisor is one of the most important things of
-your PhD. My recommendation is to find a supervisor whose  **research interests
-align** with yours, someone you feel **comfortable working with** and someone
-whose mentoring style matches your needs. 
+As a young PhD student your success will mainly depend on the relationship with
+your supervisor, so make sure you choose a person your comfortable working with
+and that their ideas match your own. 
 
-The common guidelines from most universities is that "_your supervisor is
-responsible for you_" and that "_your supervisor should ensure you get a PhD_".
-However, in practice, I have never seen any supervisor bearing the consequences
-for having neglected a PhD student. In fact, if the relationship
-student/supervisor deteriorates --- _for whatever reason_ --- it is not the
-supervisor that gets into trouble, it is the student who will risk not getting a
-PhD. 
+As you grow into a more independent academic, however, you are expected to
+progressively develop your own ideas and research agenda. 
 
-This is why I suggest the students to learn to _be in charge of their PhD_. By
-this I mean they should take ownership of their research: set priorities, make
-day-to-day decisions, and make sure the project moves forward.  By being in
+By this I mean you should take ownership of your own research: set priorities,
+make day-to-day decisions, and make sure the project moves forward.  By being in
 charge I don't mean you have to do everything on your own, I mean if something
 is not quite right you have the duty to (e.g.) raise it with your supervisor as
 opposed to expecting that your supervisor already knows everything about all
 your deadlines, your theorems, your expectations and so on.. 
 
-For example, students often say things like, “__But nobody told me that_” or,
-“__My advisor didn’t tell me this_.” Your supervisor is not meant to tell you
-everything. Many students treat their supervisor as their sole north star, or
-sometimes as their boss, assuming that everyone else’s
-opinion or direction matters less. That’s a serious mistake: your supervisor is
-neither your boss nor the one person that has all the knowledge required for
-your research. 
+For example, young students often say things like, “__But nobody told me that_”
+or, “_My advisor didn’t tell me this_.” It is a very easy mistake to think the
+supervisor is the student's sole north star or even the boss, however, an
+independent academic should learn to listen to experienced colleagues and make a
+considered judgment about how to steer their research.
 
-A good student should always take accountability and be responsible for their
-own research.  
 
 # 🧠 The Harsh Truth about University Degrees
 
