@@ -101,22 +101,15 @@ The moment you become a PhD student the institution will expect considerably
 more of you. Suddenly, you don't have all the rights you had before and you are
 going to have way more pressure on you than you ever have experienced so far. 
 
-The stark comparing between taught and research degrees is acerbated by the AI-factor; 20 years ago a 5 year degree in CS was still reasonably challenging. Nowadays, we do not even know if the candidate knows what's in their thesis.  
-The fact that institutions allow students to submit AI-generated assessments and
-theses makes **candidates less trained to work critically**. 
+The stark comparison between taught and research degrees is acerbated by the AI-factor; 20 years ago a 5 year degree in CS was still reasonably challenging. Nowadays, it is not a given that the student even knows what's in their thesis. Generally speaking, students may become less and less  **trained to work critically** because of the AI. 
 
-In a research degree a
-certain level of automation is mildly accepted within certain academic circles, but outright
-generation of papers is still very frowned upon. 
+On the other hand, while in a research degree a certain level of automation is mildly accepted within certain academic circles, outright generation of papers is still very
+frowned upon. 
 
 My suspicion is that scrutiny of research papers will become as merciless as
 ever as the number of submissions increase (because of AI) and since every
 submission can be potentially called into question of being AI-generated. 
 It is all rather disheartening, but this is already a reality.
-
-Ten years ago you could read a bad thesis and you could still say "well, at
-least they wrote it themselves" nowadays every thesis could have been
-AI-generated in which case is not even worth reading. 
 
 I'd like to think that in the end those who will survive this revolution are
 going to be those who are trained to think critically and recognise good ideas
