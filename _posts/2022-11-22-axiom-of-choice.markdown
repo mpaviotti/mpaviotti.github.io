@@ -11,8 +11,9 @@ When someone explains the problem of choice I sometimes hear "the existential
 quantifier gives you an element satisfying the predicate but does not really
 tell you what element that is". The problem I have with this sentence  is that
 it leads the audience to think that the there is a problem with the existential
-quantifier being somewhat not as constructive as we would like it to be. 
-The problem is not that the Zermelo-Fraenkel set theory (ZF) is classical (is not!) the problem has more to do with infinity and uniqueness. 
+quantifier being somewhat not as constructive as we would like it to be.  The
+problem is not that the Zermelo-Fraenkel set theory (ZF) is classical (is not!)
+the problem has more to do with infinity and uniqueness. 
 
 Assume you have an infinite collection of non-empty sets $$\mathcal{A}$$
 
@@ -20,21 +21,30 @@ $$
 \mathcal{A} = \{A_0, A_1, A_2, \dots,\} 
 $$
 
-In order to construct a choice function $$f$$ such that for each $$A_i$$ we have $$f(A_i) \in A_i$$ we need to be able to  _choose one_ element from each $$A_i$$ and collect them into one set. 
+In order to construct a choice function $$f$$ such that for each $$A_i$$ we have
+$$f(A_i) \in A_i$$ we need to be able to  _choose one_ element from each $$A_i$$
+and collect them into one set. 
 
-The problem of doing so has little to do with the existential quantifier. In fact, any proof of the statement 
-
+The problem of doing so has little to do with the existential quantifier. In
+fact, any proof of the statement 
+ 
 $$
 \exists x. P(x).
 $$
 
 yields an object $$c$$ such that $$P(c)$$ via existential elimination. This
-regardless of whether the logic is classical or not. In fact, even if you assume the law of the excluded third (or
-excluded middle) $$P \vee \neg P$$ and prove $$\exists x. P(x)$$ without providing a witness we would be able to apply existential elimination and obtain the object we need. In fact, the excluded third is only one of the axioms we can use to prove the statement without providing a witness. 
+regardless of whether the logic is classical or not. In fact, even if you assume
+the law of the excluded third (or excluded middle) $$P \vee \neg P$$ and prove
+$$\exists x. P(x)$$ without providing a witness we would be able to apply
+existential elimination and obtain the object we need. In fact, the excluded
+third is only one of the axioms we can use to prove the statement without
+providing a witness. 
 
 The problem of constructing a choice set is more connected with *infinity* and
-the _axiom schema of separation_. This axiom says that for every first-order formula there is a corresponding set; the set of all elements satisfying the given a formula. 
-In particular,  let $$\varphi$$ be a formula in first-order logic on a set $$A$$ then we can construct the set 
+the _axiom schema of separation_. This axiom says that for every first-order
+formula there is a corresponding set; the set of all elements satisfying the
+given a formula.  In particular,  let $$\varphi$$ be a formula in first-order
+logic on a set $$A$$ then we can construct the set 
 
 $$
 B = \{x \in A \mid \varphi(x)\}.
@@ -127,7 +137,9 @@ be more than one $$x$$ for each $$A_i$$. In particular, that for each $$x \in
 A_i$$ we have a **unique** $$x \in A_i$$.
 
 The issue is essentially that when $$\mathcal{A}$$ is not finite, we cannot
-simply *write down* the set $$B$$ or $$f$$ by hand. Instead we have to create a formula and then use the axiom schema of separation. In other words, there is no formula of the form
+simply *write down* the set $$B$$ or $$f$$ by hand. Instead we have to create a
+formula and then use the axiom schema of separation. In other words, there is no
+formula of the form
 
 $$(A_0,x_0) \in f \wedge (A_1,x_1) \in f \wedge \dots \wedge (A_n, x_n) \in f \wedge \dots \}$$
 
@@ -188,24 +200,26 @@ Asking the the infinite product be non-empty is the same as asking that there is
 a function $f : I \to \bicup \mathcal{A}$$ such that $$f(i) \in A_i$$ which is
 actually the definition of infinite product. 
 
-
-
 ### The Type Theoretical AC
-We are going to show that the AC is derivable in type theory.
-First we assume a family $$A : I \to \mathsf{Set}$$ of non-empty types. This corresponds to an inhabitation of the following type: 
+To state the AC in type theory assume a family $$A : I \to \mathsf{Set}$$ of
+non-empty types. This corresponds to an inhabitation of the following type: 
 
 $$
-p : \Pi_{i : I} \Sigma_{(x : A(i))} 1
+p : \prod_{i : I} \Sigma_{(x : A(i))} 1
 $$
 
 This reads as _for every index $$i$$ there is an element $$x : A(i)$$_. This
-element does not need to have any specific property, thus any element would do. 
+element does not need to have any specific property, thus any element would do.
+Yet, this assumption already guarantees that for each $$i$$ there is only one
+$$x : A(i)$$ associated with it. This is because in type theory we do not have
+$$\forall$$ quantifiers  but instead use _dependent products_ whose inhabitants
+are functions. 
 
-Then we need to state there exists a function such that for every $$A_i$$ gives
+We then need to prove there exists a function such that for every $$A_i$$ gives
 back an element $$x : A(i)$$. The following type states precisely that: 
 
 $$
-\Pi_{i \in I} A(i)
+\prod_{i \in I} A(i)
 $$
 
 The proof of this statement is obtained by just assuming an index $$i$$ and then
@@ -221,14 +235,14 @@ because the proof $$p$$ is already a function mapping an infinite "set" of
 indices to a witness of $$A(i)$$. Thus there is no obligation to prove the
 result is a function. 
 
-Interestingly, there is a more general version of AC. Assume $$I : \mathsf{Set}, A : I \to
-\mathsf{Set}$$ and $$ B : \Pi_{i : I} A(i) \to \mathsf{Set}$$.  Here $$A$$ is
-our family of types (vs sets) and $$B$$ is a type dependent on $$i$$ and
-elements of $$A(i)$$. This could be for example a predicate stating that
+Interestingly, there is a more general version of AC. Assume $$I : \mathsf{Set},
+A : I \to \mathsf{Set}$$ and $$ B : \Pi_{i : I} A(i) \to \mathsf{Set}$$.  Here
+$$A$$ is our family of types (vs sets) and $$B$$ is a type dependent on $$i$$
+and elements of $$A(i)$$. This could be for example a predicate stating that
 $$A(i)$$ is empty. Then choice is formulated in term of a distributive law 
 
 $$
-\Pi_{i : I} \Sigma_{a : A(i)} B(i,a) \simeq \Sigma_{f : \Pi_{i :I} A(i)} \Pi_{i : I} B (i, f(i)). 
+\prod_{i : I} \Sigma_{a : A(i)} B(i,a) \simeq \Sigma_{f : \Pi_{i :I} A(i)} \prod_{i : I} B (i, f(i)). 
 $$
 
 This essentially says that (from left to right) if for each $$i : I$$ there is

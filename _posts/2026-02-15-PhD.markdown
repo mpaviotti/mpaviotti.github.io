@@ -13,7 +13,7 @@ well as the **risks** involved in getting into a PhD program.
 
 **TLDR** : *This is not a degree for the faint-hearted*. 
 
-# 🎓 What a PhD Really Is
+# 🎓 The `Doom and Gloom` view
 
 There is a stark difference between a **taught degree** and a **research
 degree**.  The former is about learning the material presented in lectures and
@@ -37,10 +37,11 @@ theorems that turn out to be false and you will have to redo everything all over
 again. This means you have to be comfortable with the process of trying, failing
 and repeating until you reach a fixed-point.  
 
-This dragged on for long periods of time can be very frustrating and demotivating. 
-This may create a breach in self confidence that makes you constantly doubt
-whether you are actually cut out for it. Some people do not overcome this and
-eventually quit. 
+This dragged on for long periods of time can be very frustrating and
+demotivating and may end up creating a breach in self confidence that will make
+you constantly doubt whether you are actually cut out for it. Alas, students who
+did not succeed did not simply fail a PhD (like you fail an exam), but they
+eventually quit out of exhaustion. 
 
 A lot of students either **underestimate the amount of work** required,
 **misunderstand** the rules of the game, choose the wrong **supervisor** or the
@@ -80,36 +81,44 @@ progressively develop your own ideas and research agenda.
 
 By this I mean you should take ownership of your own research: set priorities,
 make day-to-day decisions, and make sure the project moves forward.  By being in
-charge I don't mean you have to do everything on your own, I mean if something
-is not quite right you have the duty to (e.g.) raise it with your supervisor as
-opposed to expecting that your supervisor already knows everything about all
-your deadlines, your theorems, your expectations and so on.. 
+charge I don't mean you have to do everything on your own, I mean that is your
+responsibility to keep the project alive, constantly communicating your findings
+to the team and seeking feedback.  If something is not quite right you have the
+duty to (e.g.) raise it with your supervisor as opposed to expecting that your
+supervisor already knows everything about all your deadlines, your theorems,
+your expectations and so on.. 
 
 For example, young students often say things like, “__But nobody told me that_”
 or, “_My advisor didn’t tell me this_.” It is a very easy mistake to think the
-supervisor is the student's sole north star or even the boss, however, an
-(soon-to-be) independent academic should learn to listen to other experienced
-colleagues as well and make a considered judgment about how to steer their
-research. 
+supervisor is the student's sole north star or even the boss, however, a
+(soon-to-be) independent academic should take responsibility for its own
+research agenda and learn to listen to other experienced peers as well to make a
+considered judgment about how to steer their research. 
 
 
 # 🧠 University Degrees and AI
 
-The university has a number of protection mechanisms in place for UG and PGT students ensuring 
-they have a pleasant and safe journey throughout their degree.  
+The university has a number of protection mechanisms in place for UG and PGT
+students ensuring they have a pleasant and safe journey throughout their degree.
 The moment you become a PhD student the institution will expect considerably
 more of you. Suddenly, you don't have all the rights you had before and you are
 going to have way more pressure on you than you ever have experienced so far. 
 
-The stark comparison between taught and research degrees is acerbated by the AI-factor; 20 years ago a 5 year degree in CS was still reasonably challenging. Nowadays, it is not a given that the student even knows what's in their thesis. Generally speaking, students may become less and less  **trained to work critically** because of the AI. 
+The stark comparison between taught and research degrees is acerbated by the
+AI-factor; 20 years ago a 5 year degree in CS was still reasonably challenging.
+Nowadays, it is not a given that the student even knows what's in their thesis.
+Don't get me wrong, the AI will make a lot of boring tasks go away, which is
+a good thing. However, the concern is that unexperienced young students may
+fall into the trap of letting the AI do the reasoning for them leading 
+making them less and less  **trained to work critically**. 
 
-On the other hand, while in a research degree a certain level of automation is mildly accepted within certain academic circles, outright generation of papers is still very
-frowned upon. 
-
-My suspicion is that scrutiny of research papers will become as merciless as
-ever as the number of submissions increase (because of AI) and since every
-submission can be potentially called into question of being AI-generated. 
-It is all rather disheartening, but this is already a reality.
+So, don't let the AI take control of your thinking process (!) because as an
+undergraduate you may obtain a free pass, but as a research student... well, you
+won't.  Actually, is probably that the scrutiny of research papers will become
+more and more merciless as the number of submissions increase (because of AI).
+This is also because, lurking in the back of every reviewer's mind, there will
+always be the question "has this been generated or am I reading real science?",
+and this is also going to be the question behind every PhD viva. 
 
 I'd like to think that in the end those who will survive this revolution are
 going to be those who are trained to think critically and recognise good ideas
