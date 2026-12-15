@@ -32,13 +32,14 @@ implement it, demonstrate its soundness and its relevance via the appropriate
 methodology set by the scientific method in your own specific area. 
 
 Having ideas is not that hard, but proving them correct, making them work and
-then convincing your own  peers that it is a valid idea is the hard task. You
-will **fail more than you will succeed**. 
+then convincing your own  peers that it is a valid idea is the hard task.
 
 In all likelihood, you will spend time coming up with ideas that are wrong,
 theorems that turn out to be false and you will have to redo everything all over
-again. This means you have to be comfortable with the process of trying, failing
-and repeating until you reach a fixed-point.  
+again. This means you have to be comfortable with the process of trying and
+failing repeatedly  until you reach the end of the line. In essence, you will
+**fail more than you will succeed**. 
+
 
 This dragged on for long periods of time can be very frustrating and
 demotivating and may end up creating a breach in self confidence that will make
