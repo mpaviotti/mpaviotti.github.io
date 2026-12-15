@@ -25,8 +25,8 @@ It is hard to fail a taught degree, the material is readily available to you on
 platforms like Moodle and all you have to do is .. well, learn it! On the other
 hand, in a research degree the main  theme is to *create new knowledge*. There
 is no book where this knowledge comes from, you have to come up with an idea,
-implement it, demonstrate its soundness and its relevance via the appropriate methodology set by
-the scientific method in your own specific area. 
+implement it, demonstrate its soundness and its relevance via the appropriate
+methodology set by the scientific method in your own specific area. 
 
 Having ideas is not that hard, but proving them correct, making them work and
 then convincing your own  peers that it is a valid idea is the hard task. You
@@ -89,11 +89,11 @@ supervisor already knows everything about all your deadlines, your theorems,
 your expectations and so on.. 
 
 For example, young students often say things like, “__But nobody told me that_”
-or, “_My advisor didn’t tell me this_.” It is a very easy mistake to think the
-supervisor is the student's sole north star or even the boss, however, a
-(soon-to-be) independent academic should take responsibility for its own
+or, “_My advisor didn’t tell me this_.” It is a very easy and natural mistake to think the
+supervisor is the student's sole north star or even the boss. However, as you "grow up"
+you should progressively take responsibility for your own
 research agenda and learn to listen to other experienced peers as well to make a
-considered judgment about how to steer their research. 
+considered judgment about how to steer your research. 
 
 
 # 🧠 University Degrees and AI
@@ -112,9 +112,9 @@ a good thing. However, the concern is that unexperienced young students may
 fall into the trap of letting the AI do the reasoning for them leading 
 making them less and less  **trained to work critically**. 
 
-So, don't let the AI take control of your thinking process (!) because as an
+So, **don't let the AI take control of your thinking process** (!) because as an
 undergraduate you may obtain a free pass, but as a research student... well, you
-won't.  Actually, is probably that the scrutiny of research papers will become
+won't.  Actually, is probable that the scrutiny of research papers will become
 more and more merciless as the number of submissions increase (because of AI).
 This is also because, lurking in the back of every reviewer's mind, there will
 always be the question "has this been generated or am I reading real science?",
