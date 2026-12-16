@@ -6,27 +6,29 @@ tags:
   - PhD
 ---
 
-If you are here you are probably considering getting a PhD in Computer Science or
-another topic. While a think this is a great idea(!) I would like you to take
-some time reading this page to make sure you understand the **advantages** as
-well as the **risks** involved in getting into a PhD program.
+What a great idea you just had! A PhD is a great opportunity to deepen your
+understanding of topics you found most interesting during your
+undergrad(UG)/postgrad(PGT) taught degree. At least this is the beguiling sales pitch
+everyone is presented to before realising they have  committed 4 to 6 years of
+their life to something they didn't quite expect. 
 
-**TLDR** : *This is not a degree for the faint-hearted*. 
+The reality is that this is not a degree for the
+faint-hearted nor a way to postpone your reckoning with life. If you are
+uncertain about what you like to do after your taught degree, perhaps waiting a little
+bit longer (while perhaps trying something else) is a good strategy. 
 
 # 🎓 Choose a PhD Program Wisely
 Let me just start by saying upfront that a PhD could be **the best time of your
 life**. This provided you understand what you're getting into and you do it
-right.  Failing to understand what a PhD is or failing to evaluate all possible
-risks may, in fact, turn it into the **worst choice** you've ever made.   
+right. On the other hand, taking this decision lightly and/or not evaluating all possible risks may turn it into the **worst choice** you've ever made.
 
-
-There is a stark difference between a **taught degree** and a **research
-degree**.  The former is about learning the material presented in lectures and
+There is a stark difference between a _taught degree_ and a _research
+degree_.  The former is about learning the material presented in lectures and
 passing a final exam, while the latter  focuses more on doing independent
-**original research**, **publishing and presenting** your findings and finally
-writing and defending a **doctoral thesis**.
+_original research_, _publishing and presenting_ your findings and finally
+writing and defending a _doctoral thesis_.
 
-It is hard to fail a taught degree, the material is readily available to you on
+It is **hard to fail a taught degree**, the material is readily available to you on
 platforms like Moodle and all you have to do is .. well, learn it! On the other
 hand, in a research degree the main  theme is to *create new knowledge*. There
 is no book where this knowledge comes from, you have to come up with an idea,
@@ -39,8 +41,8 @@ then convincing your own  peers that it is a valid idea is the hard task.
 In all likelihood, you will spend time coming up with ideas that are wrong,
 theorems that turn out to be false and you will have to redo everything all over
 again. This means you have to be comfortable with the process of trying and
-failing repeatedly  until you reach the end of the line. In essence, you will
-**fail more than you will succeed**. 
+failing repeatedly  until you reach the end of the line. In essence, **you will
+fail more than you will succeed**. 
 
 This dragged on for long periods of time can be very frustrating and
 demotivating and may end up creating a breach in self confidence that will make
