@@ -12,8 +12,8 @@ quantifier gives you an element satisfying the predicate but does not really
 tell you what element that is". The problem I have with this sentence  is that
 it leads the audience to think that the there is a problem with the existential
 quantifier being somewhat not as constructive as we would like it to be.  The
-problem is not that the Zermelo-Fraenkel set theory (ZF) is classical (is not!)
-the problem has more to do with infinity and uniqueness. 
+problem is not that the Zermelo-Fraenkel set theory (ZF) is classical,
+it has more to do with infinity and uniqueness. 
 
 Assume you have an infinite collection of non-empty sets $$\mathcal{A}$$
 
